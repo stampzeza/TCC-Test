@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|d:\\01 working\\tcc test\\authsystem.frontend\\authsystem.frontend\\authsystem.frontend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD714C12-F7B5-4041-8B4F-7B9C8D632AAE}|AuthSystem.Frontend\\AuthSystem.Frontend.csproj|solutionrelative:authsystem.frontend\\authsystem.frontend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AuthSystem.Frontend\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T12:07:06.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Program.cs",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Program.cs",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Program.cs",
+              "RelativeToolTip": "AuthSystem.Frontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T16:55:19.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AuthSystem.Frontend\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-02T16:55:01.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "AuthSystem.Frontend\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-02T16:54:47.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "AuthSystem.Frontend\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-02T16:54:21.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AuthSystem.Frontend\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T16:52:57.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AuthSystem.Frontend\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T16:52:31.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\Services\\ApiService.cs",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\Services\\ApiService.cs",
+              "RelativeToolTip": "AuthSystem.Frontend\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T16:51:53.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthSystem.Frontend.csproj",
+              "DocumentMoniker": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\AuthSystem.Frontend.csproj",
+              "RelativeDocumentMoniker": "AuthSystem.Frontend\\AuthSystem.Frontend.csproj",
+              "ToolTip": "D:\\01 Working\\TCC Test\\AuthSystem.Frontend\\AuthSystem.Frontend\\AuthSystem.Frontend.csproj",
+              "RelativeToolTip": "AuthSystem.Frontend\\AuthSystem.Frontend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-02T16:51:38.325Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
