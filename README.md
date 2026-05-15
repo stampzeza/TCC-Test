@@ -1,1 +1,1 @@
-Technical Skill Test – Full Stack C# .NET Developer (T.C.C. Technology)
+Full Stack C# .NET Developer
